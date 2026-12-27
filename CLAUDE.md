@@ -17,6 +17,9 @@ It uses Django, HTMX and server-rendered templates. SQLite is the production dat
 ## Working rules
 
 - Claude task branches are named `claude/<type>-<name>` and start from the latest `dev`.
+  Create them with `git switch -c`, not with `scripts/git-deliver.py --start`, because that
+  command always creates a `codex/` branch. This replaces the `--start` step in `AGENTS.md`
+  for Claude only.
 - The owner merges. Do not merge, promote or deploy without an explicit request.
 - Update `docs/status.md` and `docs/06-plan.md` in the pull request that changes them.
 - Do not invent project facts, client names or results for portfolio content.
