@@ -14,7 +14,7 @@ do not put production secrets, the database, or uploads in the Git checkout.
 
 In **Web > Add a new web app**, choose **Manual configuration** and select the
 Python 3.13 if offered, using that same version for the virtualenv below.
-The pinned [Django 6.1.1](https://pypi.org/project/Django/6.1.1/) requires
+The pinned [Django 6.1.4](https://pypi.org/project/Django/6.1.4/) requires
 Python 3.12 or newer. Do not assume that every pin in `requirements.txt` installs on
 every PythonAnywhere image. If installation fails, resolve the version/package
 mismatch before continuing. See [Changing the system image](https://help.pythonanywhere.com/pages/ChangingSystemImage/).
